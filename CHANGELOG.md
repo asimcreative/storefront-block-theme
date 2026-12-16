@@ -3,6 +3,13 @@
 All notable changes to this theme are documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the theme uses [Semantic Versioning](https://semver.org/).
 
+## 1.0.1 - 2026-12-16
+
+### Changed
+
+- README opens with a note that the theme is called **Dukaan** and is not WooCommerce's Storefront theme (the repository is named `storefront-block-theme`); readme.txt says the same at the top of the description.
+- Replaced the static "tests" badge with a plain line on how to run the tests.
+
 ## 1.0.0 - 2026-12-16
 
 ### Added

@@ -1,17 +1,20 @@
 # Dukaan: a free WooCommerce block theme (Full Site Editing)
 
+> **The theme is called Dukaan.** This repository is named `storefront-block-theme` because it is a block theme for your store front, but it is **not** WooCommerce's Storefront theme and is not affiliated with WooCommerce or Automattic. In WordPress it shows up as "Dukaan", with the folder and text domain `dukaan`.
+
 [![License: GPL v2+](https://img.shields.io/badge/license-GPL--2.0--or--later-blue.svg)](LICENSE)
 [![WordPress 6.6+](https://img.shields.io/badge/WordPress-6.6%2B-21759b.svg?logo=wordpress)](https://wordpress.org/)
 [![WooCommerce 9.4+](https://img.shields.io/badge/WooCommerce-9.4%2B-7f54b3.svg?logo=woocommerce&logoColor=white)](https://woocommerce.com/)
 [![theme.json v3](https://img.shields.io/badge/theme.json-v3-0b6b47.svg)](theme.json)
 [![PHP 7.4+](https://img.shields.io/badge/PHP-7.4%2B-777bb4.svg?logo=php&logoColor=white)](https://www.php.net/)
-[![Tests: node --test](https://img.shields.io/badge/tests-node%20--test-339933.svg?logo=node.js&logoColor=white)](tests)
 
 **Dukaan** ("shop" in Urdu) is a free, open-source **WooCommerce block theme** for online stores. It is built for **Full Site Editing** with `theme.json` v3. It includes templates for the shop, product categories, single product, cart, checkout, my account, order confirmation and blog, plus ready-made store sections: hero, featured products, shop by category, trust bar, **cash on delivery (COD)** info, customer reviews and a newsletter. Every part can be edited in the Site Editor without a page builder.
 
 It is designed for small brands and stores in **Pakistan** and anywhere else people buy online and pay on delivery. The copy uses Rs prices, explains how COD works, mentions JazzCash and Easypaisa, and offers WhatsApp updates. All of it is translatable and easy to change.
 
 ![Dukaan store front page](screenshot.png)
+
+Run the tests with `npm test`.
 
 ## Features
 
