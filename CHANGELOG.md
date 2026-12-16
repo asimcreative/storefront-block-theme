@@ -1,0 +1,18 @@
+# Changelog
+
+All notable changes to this theme are documented in this file.
+The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the theme uses [Semantic Versioning](https://semver.org/).
+
+## 1.0.0 - 2026-12-16
+
+### Added
+
+- `theme.json` v3 design tokens: warm light palette, fluid type scale, spacing scale, shadows and element styles.
+- Bundled Inter and Plus Jakarta Sans variable fonts.
+- WooCommerce templates: shop and category archive, single product, product search results, cart, checkout, my account and order confirmation.
+- Site templates: front page, blog, single post, page, full width page, archive, search and 404.
+- Template parts: header with product search, account and mini cart; footer; distraction-free checkout header.
+- Store patterns: hero, trust bar, shop by category, featured products, new arrivals, cash on delivery info, customer reviews, newsletter and a full store home page.
+- Block styles: Card, Panel, Dashed notice, Linked tile, Eyebrow, Badge, Icon circle, Star rating and Checklist.
+- Light and Dark style variations.
+- Dependency-free `npm test` checks for theme.json, templates, block markup, patterns, colour contrast and PHP syntax.
