@@ -1,0 +1,85 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/theme.json",
+  "version": 3,
+  "title": "Light",
+  "settings": {
+    "color": {
+      "palette": [
+        {
+          "slug": "base",
+          "name": "Base",
+          "color": "#ffffff"
+        },
+        {
+          "slug": "base-2",
+          "name": "Surface",
+          "color": "#f4f6fb"
+        },
+        {
+          "slug": "base-3",
+          "name": "Surface raised",
+          "color": "#e9edf7"
+        },
+        {
+          "slug": "border",
+          "name": "Border",
+          "color": "#dde2ee"
+        },
+        {
+          "slug": "contrast",
+          "name": "Contrast",
+          "color": "#111827"
+        },
+        {
+          "slug": "contrast-2",
+          "name": "Muted",
+          "color": "#4b5563"
+        },
+        {
+          "slug": "accent",
+          "name": "Accent",
+          "color": "#3d3fc4"
+        },
+        {
+          "slug": "accent-2",
+          "name": "Accent strong",
+          "color": "#2e2f9e"
+        },
+        {
+          "slug": "on-accent",
+          "name": "On accent",
+          "color": "#ffffff"
+        },
+        {
+          "slug": "highlight",
+          "name": "Highlight",
+          "color": "#fcd34d"
+        },
+        {
+          "slug": "on-highlight",
+          "name": "On highlight",
+          "color": "#111827"
+        },
+        {
+          "slug": "sale",
+          "name": "Sale",
+          "color": "#c2185b"
+        },
+        {
+          "slug": "on-sale",
+          "name": "On sale",
+          "color": "#ffffff"
+        }
+      ]
+    }
+  },
+  "styles": {
+    "elements": {
+      "button": {
+        "border": {
+          "radius": "10px"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,102 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/theme.json",
+  "version": 3,
+  "title": "Dark",
+  "settings": {
+    "color": {
+      "palette": [
+        {
+          "slug": "base",
+          "name": "Base",
+          "color": "#0f1412"
+        },
+        {
+          "slug": "base-2",
+          "name": "Surface",
+          "color": "#161d1a"
+        },
+        {
+          "slug": "base-3",
+          "name": "Surface raised",
+          "color": "#1e2723"
+        },
+        {
+          "slug": "border",
+          "name": "Border",
+          "color": "#2b3631"
+        },
+        {
+          "slug": "contrast",
+          "name": "Contrast",
+          "color": "#eef3f0"
+        },
+        {
+          "slug": "contrast-2",
+          "name": "Muted",
+          "color": "#a7b4ad"
+        },
+        {
+          "slug": "accent",
+          "name": "Accent",
+          "color": "#4ade9b"
+        },
+        {
+          "slug": "accent-2",
+          "name": "Accent strong",
+          "color": "#86efbd"
+        },
+        {
+          "slug": "on-accent",
+          "name": "On accent",
+          "color": "#05170f"
+        },
+        {
+          "slug": "highlight",
+          "name": "Highlight",
+          "color": "#f2b544"
+        },
+        {
+          "slug": "on-highlight",
+          "name": "On highlight",
+          "color": "#1c1917"
+        },
+        {
+          "slug": "sale",
+          "name": "Sale",
+          "color": "#ff8a80"
+        },
+        {
+          "slug": "on-sale",
+          "name": "On sale",
+          "color": "#2a0a07"
+        }
+      ]
+    },
+    "shadow": {
+      "presets": [
+        {
+          "slug": "soft",
+          "name": "Soft",
+          "shadow": "0 1px 2px rgb(0 0 0 / 0.4), 0 10px 30px -12px rgb(0 0 0 / 0.6)"
+        },
+        {
+          "slug": "lifted",
+          "name": "Lifted",
+          "shadow": "0 2px 4px rgb(0 0 0 / 0.4), 0 24px 48px -20px rgb(0 0 0 / 0.75)"
+        }
+      ]
+    }
+  },
+  "styles": {
+    "elements": {
+      "button": {
+        ":hover": {
+          "color": {
+            "background": "var(--wp--preset--color--accent-2)",
+            "text": "var(--wp--preset--color--on-accent)"
+          }
+        }
+      }
+    }
+  }
+}
