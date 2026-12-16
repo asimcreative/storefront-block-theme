@@ -84,23 +84,8 @@ video {
 }
 
 .dukaan-header {
-	position: sticky;
-	inset-block-start: 0;
-	z-index: 20;
-	background: color-mix(in srgb, var(--wp--preset--color--base) 92%, transparent);
-	backdrop-filter: saturate(1.4) blur(10px);
-	-webkit-backdrop-filter: saturate(1.4) blur(10px);
+	background: var(--wp--preset--color--base);
 	border-block-end: 1px solid var(--wp--preset--color--border);
-}
-
-.admin-bar .dukaan-header {
-	inset-block-start: var(--wp-admin--admin-bar--height, 0);
-}
-
-@media (max-width: 600px) {
-	.admin-bar .dukaan-header {
-		inset-block-start: 0;
-	}
 }
 
 .dukaan-header .wp-block-search__input {
