@@ -60,9 +60,19 @@
           "color": "#f2b544"
         },
         {
+          "slug": "on-highlight",
+          "name": "On highlight",
+          "color": "#1c1917"
+        },
+        {
           "slug": "sale",
           "name": "Sale",
           "color": "#b42318"
+        },
+        {
+          "slug": "on-sale",
+          "name": "On sale",
+          "color": "#ffffff"
         }
       ],
       "gradients": [
