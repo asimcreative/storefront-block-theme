@@ -1,0 +1,23 @@
+/*
+Theme Name: Dukaan
+Theme URI: https://github.com/asimcreative/storefront-block-theme
+Author: Muhammad Asim Saleem
+Author URI: https://www.asimsaleem.dev
+Description: Dukaan is a free, fast WooCommerce block theme for online stores. It ships Full Site Editing templates for the shop, product categories, single product, cart, checkout, my account, order confirmation and blog, plus ready-made store sections: hero, featured products, category grid, trust bar, cash on delivery info, testimonials and newsletter. Designed for small brands and stores in Pakistan and beyond, with PKR-friendly copy, COD messaging, RTL-ready styles, light and dark style variations and no page builder.
+Requires at least: 6.6
+Tested up to: 7.2
+Requires PHP: 7.4
+WC requires at least: 9.4
+WC tested up to: 10.4
+Version: 1.0.0
+License: GNU General Public License v2 or later
+License URI: https://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: dukaan
+Tags: e-commerce, full-site-editing, block-patterns, block-styles, style-variations, template-editing, editor-style, custom-colors, featured-images, wide-blocks, translation-ready, rtl-language-support, grid-layout, blog
+*/
+
+/*
+ * Dukaan keeps its design in theme.json and assets/css/theme.css.
+ * This file only carries the theme header; WordPress does not need any
+ * rules here. Add custom CSS from Appearance > Editor > Styles > Additional CSS.
+ */

@@ -1,0 +1,32 @@
+{
+  "name": "storefront-block-theme",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Dukaan: a free WooCommerce block theme (Full Site Editing, theme.json v3) for online stores, with COD, PKR and light/dark styles.",
+  "homepage": "https://github.com/asimcreative/storefront-block-theme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/asimcreative/storefront-block-theme.git"
+  },
+  "bugs": {
+    "url": "https://github.com/asimcreative/storefront-block-theme/issues"
+  },
+  "author": "Muhammad Asim Saleem (https://www.asimsaleem.dev)",
+  "license": "GPL-2.0-or-later",
+  "keywords": [
+    "wordpress-theme",
+    "block-theme",
+    "woocommerce-theme",
+    "full-site-editing",
+    "fse",
+    "theme-json",
+    "ecommerce",
+    "pakistan"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test tests/"
+  }
+}
