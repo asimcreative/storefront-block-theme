@@ -190,7 +190,24 @@ video {
 	background: var(--wp--preset--color--accent) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath fill='none' stroke='%23fff' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round' d='M5.5 10.5l3 3 6-7'/%3E%3C/svg%3E") center / 75% no-repeat;
 }
 
-/* Cover / Group: Category tile with a hover lift */
+/* Ordered checklist: numbered steps instead of ticks. */
+ol.is-style-dukaan-checklist {
+	counter-reset: dukaan-step;
+}
+
+ol.is-style-dukaan-checklist li::before {
+	counter-increment: dukaan-step;
+	content: counter(dukaan-step);
+	display: grid;
+	place-items: center;
+	background: var(--wp--preset--color--accent);
+	color: var(--wp--preset--color--on-accent);
+	font-size: 0.75em;
+	font-weight: 700;
+	line-height: 1;
+}
+
+/* Group: Category tile with a hover lift */
 .is-style-dukaan-tile {
 	border-radius: var(--wp--custom--radius--medium);
 	overflow: hidden;
