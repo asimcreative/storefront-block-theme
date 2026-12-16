@@ -49,7 +49,7 @@ $dukaan_categories = array(
 <!-- /wp:heading --></div>
 <!-- /wp:group -->
 
-<!-- wp:group {"align":"wide","style":{"spacing":{"blockGap":"var:preset|spacing|30"}},"layout":{"type":"grid","minimumColumnWidth":"14rem"}} -->
+<!-- wp:group {"align":"wide","style":{"spacing":{"blockGap":"var:preset|spacing|30"}},"layout":{"type":"grid","columnCount":4,"minimumColumnWidth":"9rem"}} -->
 <div class="wp-block-group alignwide"><?php foreach ( $dukaan_categories as $dukaan_category ) : ?><!-- wp:group {"className":"is-style-dukaan-tile","style":{"spacing":{"blockGap":"0","padding":{"top":"0","right":"0","bottom":"0","left":"0"}}},"backgroundColor":"base-2","layout":{"type":"default"}} -->
 <div class="wp-block-group is-style-dukaan-tile has-base-2-background-color has-background" style="padding-top:0;padding-right:0;padding-bottom:0;padding-left:0"><!-- wp:image {"aspectRatio":"4/3","scale":"cover","sizeSlug":"full","linkDestination":"none"} -->
 <figure class="wp-block-image size-full"><img src="<?php echo esc_url( get_theme_file_uri( 'assets/images/' . $dukaan_category['image'] ) ); ?>" alt="" style="aspect-ratio:4/3;object-fit:cover"/></figure>

@@ -43,7 +43,7 @@ $dukaan_reviews = array(
 <!-- /wp:heading --></div>
 <!-- /wp:group -->
 
-<!-- wp:group {"align":"wide","style":{"spacing":{"blockGap":"var:preset|spacing|30"}},"layout":{"type":"grid","minimumColumnWidth":"17rem"}} -->
+<!-- wp:group {"align":"wide","style":{"spacing":{"blockGap":"var:preset|spacing|30"}},"layout":{"type":"grid","columnCount":3,"minimumColumnWidth":"17rem"}} -->
 <div class="wp-block-group alignwide"><?php foreach ( $dukaan_reviews as $dukaan_review ) : ?><!-- wp:group {"className":"is-style-dukaan-card","style":{"spacing":{"padding":{"top":"var:preset|spacing|40","right":"var:preset|spacing|40","bottom":"var:preset|spacing|40","left":"var:preset|spacing|40"},"blockGap":"var:preset|spacing|30"}},"layout":{"type":"flex","orientation":"vertical","justifyContent":"stretch"}} -->
 <div class="wp-block-group is-style-dukaan-card" style="padding-top:var(--wp--preset--spacing--40);padding-right:var(--wp--preset--spacing--40);padding-bottom:var(--wp--preset--spacing--40);padding-left:var(--wp--preset--spacing--40)"><!-- wp:paragraph {"className":"is-style-dukaan-stars"} -->
 <p class="is-style-dukaan-stars"><span aria-hidden="true">★★★★★</span><span class="screen-reader-text"><?php echo esc_html__( 'Rated 5 out of 5', 'dukaan' ); ?></span></p>

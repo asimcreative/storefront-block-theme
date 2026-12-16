@@ -37,8 +37,8 @@
 <h2 class="wp-block-heading is-style-dukaan-eyebrow has-x-small-font-size"><?php echo esc_html__( 'Shop', 'dukaan' ); ?></h2>
 <!-- /wp:heading -->
 
-<!-- wp:list {"fontSize":"small","style":{"typography":{"lineHeight":"2"}}} -->
-<ul style="line-height:2" class="wp-block-list has-small-font-size"><!-- wp:list-item -->
+<!-- wp:list {"className":"dukaan-link-list","fontSize":"small","style":{"typography":{"lineHeight":"2"}}} -->
+<ul style="line-height:2" class="wp-block-list dukaan-link-list has-small-font-size"><!-- wp:list-item -->
 <li><a href="<?php echo esc_url( home_url( '/shop/' ) ); ?>"><?php echo esc_html__( 'All products', 'dukaan' ); ?></a></li>
 <!-- /wp:list-item -->
 
@@ -61,8 +61,8 @@
 <h2 class="wp-block-heading is-style-dukaan-eyebrow has-x-small-font-size"><?php echo esc_html__( 'Help', 'dukaan' ); ?></h2>
 <!-- /wp:heading -->
 
-<!-- wp:list {"fontSize":"small","style":{"typography":{"lineHeight":"2"}}} -->
-<ul style="line-height:2" class="wp-block-list has-small-font-size"><!-- wp:list-item -->
+<!-- wp:list {"className":"dukaan-link-list","fontSize":"small","style":{"typography":{"lineHeight":"2"}}} -->
+<ul style="line-height:2" class="wp-block-list dukaan-link-list has-small-font-size"><!-- wp:list-item -->
 <li><a href="<?php echo esc_url( home_url( '/my-account/' ) ); ?>"><?php echo esc_html__( 'Track your order', 'dukaan' ); ?></a></li>
 <!-- /wp:list-item -->
 

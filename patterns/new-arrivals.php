@@ -40,7 +40,7 @@
 
 <!-- wp:woocommerce/product-price {"fontSize":"small"} /-->
 
-<!-- wp:woocommerce/product-button {"fontSize":"small","style":{"spacing":{"margin":{"top":"var:preset|spacing|10"}}}} /-->
+<!-- wp:woocommerce/product-button {"textAlign":"left","fontSize":"small","style":{"spacing":{"margin":{"top":"var:preset|spacing|10"}}}} /-->
 <!-- /wp:woocommerce/product-template --></div>
 <!-- /wp:woocommerce/product-collection --></section>
 <!-- /wp:group -->

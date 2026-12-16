@@ -98,6 +98,24 @@ video {
 	}
 }
 
+/* ------------------------------------------------------------ footer */
+
+.dukaan-link-list {
+	list-style: none;
+	padding-inline-start: 0;
+}
+
+.dukaan-link-list a {
+	color: inherit;
+	text-decoration: none;
+}
+
+.dukaan-link-list a:hover,
+.dukaan-link-list a:focus-visible {
+	color: var(--wp--preset--color--accent);
+	text-decoration: underline;
+}
+
 /* ------------------------------------------------------------ block styles */
 
 /* Group: Card */
@@ -261,7 +279,8 @@ ol.is-style-dukaan-checklist li::before {
 }
 
 .wc-block-components-product-sale-badge,
-.wc-block-components-product-sale-badge.wc-block-components-product-sale-badge {
+.wc-block-components-product-sale-badge.wc-block-components-product-sale-badge,
+.woocommerce span.onsale {
 	background: var(--wp--preset--color--sale);
 	color: var(--wp--preset--color--on-sale);
 	border: 0;
