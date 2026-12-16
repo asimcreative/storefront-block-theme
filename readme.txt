@@ -3,7 +3,7 @@ Contributors: asimcreative
 Requires at least: 6.6
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.0.0
+Stable tag: 1.0.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 Tags: e-commerce, full-site-editing, block-patterns, block-styles, style-variations, template-editing, editor-style, custom-colors, wide-blocks, translation-ready, rtl-language-support, blog
@@ -11,6 +11,8 @@ Tags: e-commerce, full-site-editing, block-patterns, block-styles, style-variati
 A fast, free WooCommerce block theme for online stores, with cash on delivery messaging and light and dark styles.
 
 == Description ==
+
+Dukaan is not WooCommerce's Storefront theme and is not affiliated with WooCommerce or Automattic. Its source code lives in the GitHub repository "storefront-block-theme".
 
 Dukaan ("shop" in Urdu) is a Full Site Editing block theme for WooCommerce stores. Every template, header and footer is made of blocks, so you can change the whole store from Appearance > Editor without a page builder.
 
@@ -57,6 +59,9 @@ Go to Appearance > Editor > Styles and choose the Dark variation.
 No. Dukaan is an independent theme and is not affiliated with WooCommerce or its Storefront theme.
 
 == Changelog ==
+
+= 1.0.1 =
+* Documentation: the README and readme.txt now say up front that the theme is called Dukaan and is not WooCommerce's Storefront theme.
 
 = 1.0.0 =
 * Initial release.
