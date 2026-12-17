@@ -1,14 +1,22 @@
-# Dukaan: a free WooCommerce block theme (Full Site Editing)
+# Dukaan: free WooCommerce block theme for online stores with cash on delivery
 
-> **The theme is called Dukaan.** This repository is named `storefront-block-theme` because it is a block theme for your store front, but it is **not** WooCommerce's Storefront theme and is not affiliated with WooCommerce or Automattic. In WordPress it shows up as "Dukaan", with the folder and text domain `dukaan`.
+**Dukaan** ("shop" in Urdu) is a free, open-source **WooCommerce block theme** for online stores that lets you build and edit the whole shop, from home page to checkout, in the Site Editor without a page builder. It is built by [Muhammad Asim Saleem](https://www.asimsaleem.dev) for **Full Site Editing** with `theme.json` v3.
+
+```bash
+wp theme install https://github.com/asimcreative/storefront-block-theme/archive/refs/heads/main.zip
+mv wp-content/themes/storefront-block-theme-main wp-content/themes/dukaan
+wp theme activate dukaan
+```
 
 [![CI](https://github.com/asimcreative/storefront-block-theme/actions/workflows/ci.yml/badge.svg)](https://github.com/asimcreative/storefront-block-theme/actions/workflows/ci.yml) [![License: GPL v2+](https://img.shields.io/badge/license-GPL--2.0--or--later-blue.svg)](LICENSE) [![WordPress 6.6+](https://img.shields.io/badge/WordPress-6.6%2B-21759b.svg?logo=wordpress)](https://wordpress.org/) [![WooCommerce 9.4+](https://img.shields.io/badge/WooCommerce-9.4%2B-7f54b3.svg?logo=woocommerce&logoColor=white)](https://woocommerce.com/) [![theme.json v3](https://img.shields.io/badge/theme.json-v3-0b6b47.svg)](theme.json) [![PHP 7.4+](https://img.shields.io/badge/PHP-7.4%2B-777bb4.svg?logo=php&logoColor=white)](https://www.php.net/)
 
-**Dukaan** ("shop" in Urdu) is a free, open-source **WooCommerce block theme** for online stores. It is built for **Full Site Editing** with `theme.json` v3. It includes templates for the shop, product categories, single product, cart, checkout, my account, order confirmation and blog, plus ready-made store sections: hero, featured products, shop by category, trust bar, **cash on delivery (COD)** info, customer reviews and a newsletter. Every part can be edited in the Site Editor without a page builder.
+> **The theme is called Dukaan.** This repository is named `storefront-block-theme` because it is a block theme for your store front, but it is **not** WooCommerce's Storefront theme and is not affiliated with WooCommerce or Automattic. In WordPress it shows up as "Dukaan", with the folder and text domain `dukaan`.
+
+It includes templates for the shop, product categories, single product, cart, checkout, my account, order confirmation and blog, plus ready-made store sections: hero, featured products, shop by category, trust bar, **cash on delivery (COD)** info, customer reviews and a newsletter.
 
 It is designed for small brands and stores in **Pakistan** and anywhere else people buy online and pay on delivery. The copy uses Rs prices, explains how COD works, mentions JazzCash and Easypaisa, and offers WhatsApp updates. All of it is translatable and easy to change.
 
-![Dukaan store front page](screenshot.png)
+![Dukaan WooCommerce block theme store front page with hero, trust bar and product sections](screenshot.png)
 
 ## Features
 
@@ -22,7 +30,7 @@ It is designed for small brands and stores in **Pakistan** and anywhere else peo
   - New arrivals (newest products)
   - Cash on delivery info: three steps, COD fee and limits, open-parcel policy and an Urdu line
   - Customer reviews with star ratings and cities
-  - Newsletter call to action with email and WhatsApp updates buttons
+  - Newsletter call to action with email and WhatsApp updates buttons (plain links, so no newsletter plugin is needed)
   - A complete **Store home page** pattern for new pages
 - **Header** with announcement bar, navigation, product search, account icon and mini cart.
 - **Product pages** show COD, delivery and returns promises right under *Add to cart*, plus related products.
@@ -107,17 +115,29 @@ The tests cover:
 
 ## FAQ
 
-**Is this the WooCommerce Storefront theme?** No. Dukaan is an independent block theme and is not affiliated with WooCommerce or its classic Storefront theme. The repository is called `storefront-block-theme` because that is what it is: a block theme for your storefront.
+### Is this the WooCommerce Storefront theme?
 
-**Do I need a page builder?** No. Everything is made of core and WooCommerce blocks, editable in the Site Editor.
+No. Dukaan is an independent block theme and is not affiliated with WooCommerce or its classic Storefront theme. The repository is called `storefront-block-theme` because that is what it is: a block theme for your storefront.
 
-**Does the newsletter section collect emails?** It links to email and WhatsApp so it works without a plugin. If you use a newsletter plugin, replace the buttons with its form block.
+### Is Dukaan free?
 
-**Can I use it without WooCommerce?** Yes for the blog and pages. The store templates, mini cart and product sections need WooCommerce.
+Yes. Dukaan is free and open source under the GNU General Public License v2 or later.
 
-**Does it support Urdu or Arabic (RTL)?** Yes. The stylesheet uses logical CSS properties, and the COD section shows an Urdu line with `dir="rtl"`. For full Urdu typography, add an Urdu font (for example Noto Nastaliq Urdu) in *Styles → Typography*.
+### Can I use Dukaan without WooCommerce?
 
-**How do I switch to the dark design?** Go to *Appearance → Editor → Styles* and choose **Dark**.
+Yes for the blog, pages and front page. The store templates, mini cart and product sections need WooCommerce 9.4 or newer.
+
+### Do I need a page builder?
+
+No. Everything is made of core and WooCommerce blocks, editable in Appearance > Editor.
+
+### Does it support Urdu or Arabic (RTL)?
+
+Yes. The stylesheet uses logical CSS properties, and the COD section shows an Urdu line with `dir="rtl"`. For full Urdu typography, add an Urdu font (for example Noto Nastaliq Urdu) in Styles > Typography.
+
+### How do I switch to the dark design?
+
+Go to Appearance > Editor > Styles and choose the **Dark** style variation.
 
 ## License
 
@@ -127,4 +147,4 @@ Bundled fonts (Inter and Plus Jakarta Sans) use the SIL Open Font License 1.1. T
 
 ---
 
-Built by [Asim Saleem](https://www.asimsaleem.dev)
+Built by [Muhammad Asim Saleem](https://www.asimsaleem.dev)

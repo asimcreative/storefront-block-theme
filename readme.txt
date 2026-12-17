@@ -6,9 +6,9 @@ Requires PHP: 7.4
 Stable tag: 1.0.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
-Tags: e-commerce, full-site-editing, block-patterns, block-styles, style-variations, template-editing, editor-style, custom-colors, wide-blocks, translation-ready, rtl-language-support, blog
+Tags: e-commerce, full-site-editing, block-patterns, style-variations, rtl-language-support
 
-A fast, free WooCommerce block theme for online stores, with cash on delivery messaging and light and dark styles.
+Free WooCommerce block theme for online stores, with cash on delivery messaging, store section patterns and light and dark styles.
 
 == Description ==
 
@@ -38,25 +38,29 @@ Features:
 
 == Frequently Asked Questions ==
 
-= Does Dukaan need WooCommerce? =
+= Is this the WooCommerce Storefront theme? =
 
-The blog, pages and front page work without it, but the store templates, mini cart and product sections need WooCommerce 9.4 or newer.
+No. Dukaan is an independent block theme and is not affiliated with WooCommerce or its classic Storefront theme. The repository is called storefront-block-theme because it is a block theme for your storefront.
 
-= Where do the featured products come from? =
+= Is Dukaan free? =
 
-The Featured products section shows products marked with the star in Products > All Products. New arrivals shows your newest products.
+Yes. Dukaan is free and open source under the GNU General Public License v2 or later.
 
-= How do I point the category tiles at my own categories? =
+= Can I use Dukaan without WooCommerce? =
 
-Open the front page in the Site Editor, select a category heading and change its link to your product category page.
+Yes for the blog, pages and front page. The store templates, mini cart and product sections need WooCommerce 9.4 or newer.
+
+= Do I need a page builder? =
+
+No. Everything is made of core and WooCommerce blocks, editable in Appearance > Editor.
+
+= Does it support Urdu or Arabic (RTL)? =
+
+Yes. The stylesheet uses logical CSS properties, and the COD section shows an Urdu line with dir="rtl". For full Urdu typography, add an Urdu font (for example Noto Nastaliq Urdu) in Styles > Typography.
 
 = How do I switch to the dark design? =
 
-Go to Appearance > Editor > Styles and choose the Dark variation.
-
-= Is this the WooCommerce Storefront theme? =
-
-No. Dukaan is an independent theme and is not affiliated with WooCommerce or its Storefront theme.
+Go to Appearance > Editor > Styles and choose the Dark style variation.
 
 == Changelog ==
 
@@ -76,15 +80,9 @@ Initial release.
 Dukaan WordPress Theme, (C) 2026 Muhammad Asim Saleem.
 Dukaan is distributed under the terms of the GNU GPL.
 
-This program is free software: you can redistribute it and/or modify
-it under the terms of the GNU General Public License as published by
-the Free Software Foundation, either version 2 of the License, or
-(at your option) any later version.
+This program is free software: you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation, either version 2 of the License, or (at your option) any later version.
 
-This program is distributed in the hope that it will be useful,
-but WITHOUT ANY WARRANTY; without even the implied warranty of
-MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
-GNU General Public License for more details.
+This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU General Public License for more details.
 
 This theme bundles the following third-party resources:
 
