@@ -2,12 +2,7 @@
 
 > **The theme is called Dukaan.** This repository is named `storefront-block-theme` because it is a block theme for your store front, but it is **not** WooCommerce's Storefront theme and is not affiliated with WooCommerce or Automattic. In WordPress it shows up as "Dukaan", with the folder and text domain `dukaan`.
 
-[![CI](https://github.com/asimcreative/storefront-block-theme/actions/workflows/ci.yml/badge.svg)](https://github.com/asimcreative/storefront-block-theme/actions/workflows/ci.yml)
-[![License: GPL v2+](https://img.shields.io/badge/license-GPL--2.0--or--later-blue.svg)](LICENSE)
-[![WordPress 6.6+](https://img.shields.io/badge/WordPress-6.6%2B-21759b.svg?logo=wordpress)](https://wordpress.org/)
-[![WooCommerce 9.4+](https://img.shields.io/badge/WooCommerce-9.4%2B-7f54b3.svg?logo=woocommerce&logoColor=white)](https://woocommerce.com/)
-[![theme.json v3](https://img.shields.io/badge/theme.json-v3-0b6b47.svg)](theme.json)
-[![PHP 7.4+](https://img.shields.io/badge/PHP-7.4%2B-777bb4.svg?logo=php&logoColor=white)](https://www.php.net/)
+[![CI](https://github.com/asimcreative/storefront-block-theme/actions/workflows/ci.yml/badge.svg)](https://github.com/asimcreative/storefront-block-theme/actions/workflows/ci.yml) [![License: GPL v2+](https://img.shields.io/badge/license-GPL--2.0--or--later-blue.svg)](LICENSE) [![WordPress 6.6+](https://img.shields.io/badge/WordPress-6.6%2B-21759b.svg?logo=wordpress)](https://wordpress.org/) [![WooCommerce 9.4+](https://img.shields.io/badge/WooCommerce-9.4%2B-7f54b3.svg?logo=woocommerce&logoColor=white)](https://woocommerce.com/) [![theme.json v3](https://img.shields.io/badge/theme.json-v3-0b6b47.svg)](theme.json) [![PHP 7.4+](https://img.shields.io/badge/PHP-7.4%2B-777bb4.svg?logo=php&logoColor=white)](https://www.php.net/)
 
 **Dukaan** ("shop" in Urdu) is a free, open-source **WooCommerce block theme** for online stores. It is built for **Full Site Editing** with `theme.json` v3. It includes templates for the shop, product categories, single product, cart, checkout, my account, order confirmation and blog, plus ready-made store sections: hero, featured products, shop by category, trust bar, **cash on delivery (COD)** info, customer reviews and a newsletter. Every part can be edited in the Site Editor without a page builder.
 
@@ -112,23 +107,17 @@ The tests cover:
 
 ## FAQ
 
-**Is this the WooCommerce Storefront theme?**
-No. Dukaan is an independent block theme and is not affiliated with WooCommerce or its classic Storefront theme. The repository is called `storefront-block-theme` because that is what it is: a block theme for your storefront.
+**Is this the WooCommerce Storefront theme?** No. Dukaan is an independent block theme and is not affiliated with WooCommerce or its classic Storefront theme. The repository is called `storefront-block-theme` because that is what it is: a block theme for your storefront.
 
-**Do I need a page builder?**
-No. Everything is made of core and WooCommerce blocks, editable in the Site Editor.
+**Do I need a page builder?** No. Everything is made of core and WooCommerce blocks, editable in the Site Editor.
 
-**Does the newsletter section collect emails?**
-It links to email and WhatsApp so it works without a plugin. If you use a newsletter plugin, replace the buttons with its form block.
+**Does the newsletter section collect emails?** It links to email and WhatsApp so it works without a plugin. If you use a newsletter plugin, replace the buttons with its form block.
 
-**Can I use it without WooCommerce?**
-Yes for the blog and pages. The store templates, mini cart and product sections need WooCommerce.
+**Can I use it without WooCommerce?** Yes for the blog and pages. The store templates, mini cart and product sections need WooCommerce.
 
-**Does it support Urdu or Arabic (RTL)?**
-Yes. The stylesheet uses logical CSS properties, and the COD section shows an Urdu line with `dir="rtl"`. For full Urdu typography, add an Urdu font (for example Noto Nastaliq Urdu) in *Styles → Typography*.
+**Does it support Urdu or Arabic (RTL)?** Yes. The stylesheet uses logical CSS properties, and the COD section shows an Urdu line with `dir="rtl"`. For full Urdu typography, add an Urdu font (for example Noto Nastaliq Urdu) in *Styles → Typography*.
 
-**How do I switch to the dark design?**
-Go to *Appearance → Editor → Styles* and choose **Dark**.
+**How do I switch to the dark design?** Go to *Appearance → Editor → Styles* and choose **Dark**.
 
 ## License
 
