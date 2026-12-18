@@ -2,6 +2,12 @@
 
 All notable changes to this theme are documented in this file. The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the theme uses [Semantic Versioning](https://semver.org/).
 
+## Unreleased
+
+### Fixed
+
+- Buttons lost their keyboard focus indicator in forced colors mode (Windows High Contrast): the focus style removed the outline and drew the ring with `box-shadow`, which forced colors mode does not paint. The outline is now transparent instead of removed, so it shows in the system colour there and the ring looks the same everywhere else. A test makes sure no focus style sets `outline: none` again.
+
 ## 1.0.1 - 2026-12-16
 
 ### Changed

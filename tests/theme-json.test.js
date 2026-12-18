@@ -125,3 +125,14 @@ test( 'every palette meets WCAG AA contrast for text, links, buttons and badges'
 	}
 	assert.deepEqual( problems, [] );
 } );
+
+test( 'focus styles never remove the outline, so focus stays visible in forced colors mode', () => {
+	const css = read( 'assets/css/theme.css' ).replace( /\/\*[\s\S]*?\*\//g, '' );
+	const problems = [];
+	for ( const [ , selector, body ] of css.matchAll( /([^{}]+)\{([^{}]*)\}/g ) ) {
+		if ( /:focus/.test( selector ) && /(^|;)\s*outline\s*:\s*(none|0)\s*(;|$)/m.test( body ) ) {
+			problems.push( selector.trim() );
+		}
+	}
+	assert.deepEqual( problems, [] );
+} );
