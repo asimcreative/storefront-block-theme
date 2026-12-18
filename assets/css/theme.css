@@ -42,7 +42,9 @@ video {
 }
 
 :where(.wp-element-button, .wp-block-button__link):focus-visible {
-	outline: none;
+	/* Transparent, not none: forced colors mode drops the box-shadow ring
+	   but paints this outline in the system colour, so focus stays visible. */
+	outline: 2px solid transparent;
 	box-shadow: var(--dukaan-ring);
 }
 
