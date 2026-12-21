@@ -73,11 +73,12 @@ git archive --format=zip --prefix=dukaan/ -o dukaan.zip HEAD
 
 1. **Front page:** the `front-page` template is the store home. Edit it in *Appearance → Editor → Templates → Front Page*, or start a normal page from the **Store home page** pattern.
 2. **Blog:** create a page called *Blog* and choose it as the *Posts page* in *Settings → Reading*. The header links to `/blog/`.
-3. **Featured products:** click the star next to products in *Products → All Products*.
-4. **Categories:** the category tiles link to `/product-category/clothing/`, `footwear`, `home-living` and `beauty`. Select a tile heading to change the link, image and text.
-5. **Currency:** set *WooCommerce → Settings → General → Currency* to *Pakistani rupee (₨)* or your own currency.
-6. **Cash on delivery:** enable it in *WooCommerce → Settings → Payments*. Then update the COD fee and limits in the *Cash on delivery info* section to match your rules.
-7. **Contact details:** replace the placeholder phone `0300 0000000`, the WhatsApp link and `hello@example.com` in the footer, newsletter and checkout footer.
+3. **Sale page:** the *Sale* links open `/shop/?on_sale=1`, which the theme limits to products with an active sale price. Nothing to set up; the same parameter works on category pages and product searches.
+4. **Featured products:** click the star next to products in *Products → All Products*.
+5. **Categories:** the category tiles link to `/product-category/clothing/`, `footwear`, `home-living` and `beauty`. Select a tile heading to change the link, image and text.
+6. **Currency:** set *WooCommerce → Settings → General → Currency* to *Pakistani rupee (₨)* or your own currency.
+7. **Cash on delivery:** enable it in *WooCommerce → Settings → Payments*. Then update the COD fee and limits in the *Cash on delivery info* section to match your rules.
+8. **Contact details:** replace the placeholder phone `0300 0000000`, the WhatsApp link and `hello@example.com` in the footer, newsletter and checkout footer.
 
 ## Templates
 
@@ -112,6 +113,7 @@ The tests cover:
 - **References:** template parts, patterns, colour, font size, gradient and spacing presets all resolve. Product collections use distinct query IDs.
 - **Patterns:** required headers, prefixed slugs, registered categories and block styles, text domain, escaping and image files.
 - **PHP:** `php -l` on every PHP file.
+- **Sale filter:** `/shop/?on_sale=1` limits the product query to discounted products.
 
 ## FAQ
 

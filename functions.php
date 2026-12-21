@@ -130,3 +130,34 @@ if ( ! function_exists( 'dukaan_register_block_styles' ) ) :
 	}
 endif;
 add_action( 'init', 'dukaan_register_block_styles' );
+
+if ( ! function_exists( 'dukaan_filter_sale_products' ) ) :
+	/**
+	 * Shows only discounted products on /shop/?on_sale=1.
+	 *
+	 * The "Sale" links in the header, hero and footer use this address.
+	 * WooCommerce has no such URL parameter of its own, so without this
+	 * filter the links would open the full shop.
+	 *
+	 * @since 1.0.2
+	 *
+	 * @param WP_Query $query Main product query of the shop, a product archive or a product search.
+	 * @return void
+	 */
+	function dukaan_filter_sale_products( $query ) {
+		// phpcs:ignore WordPress.Security.NonceVerification.Recommended -- Public, read-only filter.
+		if ( ! isset( $_GET['on_sale'] ) || '1' !== $_GET['on_sale'] ) {
+			return;
+		}
+
+		$product_ids = array_map( 'intval', wc_get_product_ids_on_sale() );
+		$limit_to    = array_map( 'intval', (array) $query->get( 'post__in' ) );
+		if ( array_filter( $limit_to ) ) {
+			$product_ids = array_values( array_intersect( $limit_to, $product_ids ) );
+		}
+
+		// An empty post__in means "no limit" to WP_Query; 0 matches nothing.
+		$query->set( 'post__in', $product_ids ? $product_ids : array( 0 ) );
+	}
+endif;
+add_action( 'woocommerce_product_query', 'dukaan_filter_sale_products' );
