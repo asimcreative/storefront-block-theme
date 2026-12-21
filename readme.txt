@@ -3,7 +3,7 @@ Contributors: asimcreative
 Requires at least: 6.6
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.0.1
+Stable tag: 1.0.2
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 Tags: e-commerce, full-site-editing, block-patterns, style-variations, rtl-language-support
@@ -64,6 +64,11 @@ Go to Appearance > Editor > Styles and choose the Dark style variation.
 
 == Changelog ==
 
+= 1.0.2 =
+* Fixed: the Sale links now show only discounted products instead of the full shop.
+* Fixed: the keyboard focus ring is visible on product images, in the My Account menu and on buttons in Windows High Contrast mode.
+* Fixed: the current page marker in the My Account menu follows the text direction.
+
 = 1.0.1 =
 * Documentation: the README and readme.txt now say up front that the theme is called Dukaan and is not WooCommerce's Storefront theme.
 
@@ -71,6 +76,9 @@ Go to Appearance > Editor > Styles and choose the Dark style variation.
 * Initial release.
 
 == Upgrade Notice ==
+
+= 1.0.2 =
+The Sale links now show only discounted products.
 
 = 1.0.0 =
 Initial release.
