@@ -276,6 +276,15 @@ ol.is-style-dukaan-checklist li::before {
 	overflow: hidden;
 }
 
+/* The link clips the hover zoom itself, so its focus ring can show outside. */
+.wc-block-product-template .wc-block-components-product-image a {
+	overflow: hidden;
+}
+
+.wc-block-product-template .wc-block-components-product-image:focus-within {
+	overflow: visible;
+}
+
 .wc-block-product-template .wc-block-product:hover .wc-block-components-product-image img {
 	transform: scale(1.03);
 }
@@ -370,7 +379,13 @@ ol.is-style-dukaan-checklist li::before {
 	background: var(--wp--preset--color--base-2);
 	color: var(--wp--preset--color--accent);
 	font-weight: 600;
-	box-shadow: inset 3px 0 0 var(--wp--preset--color--accent);
+	border-inline-start: 3px solid var(--wp--preset--color--accent);
+	padding-inline-start: calc(1rem - 3px);
+}
+
+/* The rounded list clips anything outside it, so draw the ring inside. */
+.woocommerce-MyAccount-navigation a:focus-visible {
+	outline-offset: -3px;
 }
 
 .woocommerce-MyAccount-navigation-link a:hover {

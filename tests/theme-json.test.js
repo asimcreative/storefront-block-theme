@@ -136,3 +136,20 @@ test( 'focus styles never remove the outline, so focus stays visible in forced c
 	}
 	assert.deepEqual( problems, [] );
 } );
+
+test( 'containers that clip links leave room for the focus ring', () => {
+	const css = read( 'assets/css/theme.css' ).replace( /\/\*[\s\S]*?\*\//g, '' );
+	const rules = [ ...css.matchAll( /([^{}]+)\{([^{}]*)\}/g ) ].map( ( [ , selector, body ] ) => [ selector.trim(), body ] );
+	const declares = ( selector, declaration ) => rules.some( ( [ s, body ] ) => s === selector && body.includes( declaration ) );
+	const image = '.wc-block-product-template .wc-block-components-product-image';
+
+	assert.ok( declares( image, 'overflow: hidden' ) );
+	assert.ok( declares( `${ image }:focus-within`, 'overflow: visible' ), 'product image links' );
+	assert.ok( declares( '.woocommerce-MyAccount-navigation a:focus-visible', 'outline-offset: -3px' ), 'My Account menu' );
+} );
+
+test( 'the stylesheet has no left or right values that would not flip in RTL', () => {
+	const css = read( 'assets/css/theme.css' ).replace( /\/\*[\s\S]*?\*\//g, '' );
+	const physical = /(?:^|[\s;{])(?:(?:margin|padding|border)-(?:left|right)[\w-]*|left|right|float|text-align)\s*:(?!\s*center)[^;]+|box-shadow:\s*inset\s+-?[1-9][^;]*/gm;
+	assert.deepEqual( css.match( physical ), null );
+} );
