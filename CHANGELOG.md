@@ -6,6 +6,7 @@ All notable changes to this theme are documented in this file. The format is bas
 
 ### Fixed
 
+- The "Sale" links in the header, hero and footer opened the full shop. They point to `/shop/?on_sale=1`, but WooCommerce has no such URL parameter. The theme now handles it and lists only discounted products; sorting, result counts and pagination keep working.
 - Buttons lost their keyboard focus indicator in forced colors mode (Windows High Contrast): the focus style removed the outline and drew the ring with `box-shadow`, which forced colors mode does not paint. The outline is now transparent instead of removed, so it shows in the system colour there and the ring looks the same everywhere else. A test makes sure no focus style sets `outline: none` again.
 
 ## 1.0.1 - 2026-12-16
